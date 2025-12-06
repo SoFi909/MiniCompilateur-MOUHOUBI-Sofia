@@ -1,0 +1,1 @@
+Lancer avec : java -jar MOUHOUBI_Sofia_MiniCompilateur.jar "fichier.txt"

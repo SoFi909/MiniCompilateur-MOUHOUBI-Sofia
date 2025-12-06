@@ -1,0 +1,13 @@
+public class TestMiniCompilateur {
+
+    public static void main(String[] args) {
+        int a = 10;
+        int @ = 0;
+        int resultat = $;
+
+        a = a + 5;
+
+        
+    }
+
+}
